@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "payoutsieve-lite"
+version = "0.1.0"
+description = "Zero-dependency CLI inspector for Stripe, PayPal, Gumroad, Etsy & Shopify payout CSVs — exact Decimal fee, refund, net reconciliation & duplicate TxID audit."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "PayoutSieve Contributors" }
+]
+keywords = [
+    "stripe",
+    "paypal",
+    "gumroad",
+    "etsy",
+    "shopify",
+    "bookkeeping",
+    "1099-k",
+    "csv",
+    "reconciliation",
+    "accounting",
+    "cli"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business :: Financial :: Accounting",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.scripts]
+payoutsieve-lite = "payoutsieve_lite.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["payoutsieve_lite*"]
